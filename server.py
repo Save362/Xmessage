@@ -500,9 +500,9 @@ def send_message(data):
 
 # ---------- STARTUP ----------
 
-if __name__ == "__main__":
-    init_db()
+init_db()
 
+if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
 
     socketio.run(
