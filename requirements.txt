@@ -1,5 +1,5 @@
-
 Flask
 Flask-SocketIO
 simple-websocket
 gunicorn
+psycopg2-binary
